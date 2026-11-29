@@ -26,10 +26,10 @@ El corresponsal de la BBC, Mark Lowen, informa desde Madrid, donde la votación 
 
 ### Why Spain's election is so important
 
-Millions of Spaniards are voting in a snap general election that could bring an end to Prime Minister Pedro SÃ¡nchez's eight years in power.
+Millions of Spaniards have voted in a snap general election that could bring an end to Prime Minister Pedro SÃ¡nchez's eight years in power.
 
 The election was called early after MP's rejected government legislation to address Spain's housing crisis - with public anger also mounting over corruption scandals, two deadly rail crashes and rising immigration.
 
 Polls suggest SÃ¡nchez's Socialist Party is narrowly behind Alberto NÃºÃ±ez FeijÃ³o's conservative People's Party, which may need support from the far-right Vox party to secure a governing majority.
 
-BBC correspondent Mark Lowen reports from Madrid where voting ends at 20:00 local time on Sunday.
+BBC correspondent Mark Lowen reports from Madrid.
