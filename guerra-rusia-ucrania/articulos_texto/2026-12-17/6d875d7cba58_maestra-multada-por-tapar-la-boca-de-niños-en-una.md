@@ -30,7 +30,7 @@ La sentencia judicial original de abril determinó que no había pruebas de que 
 
 ### Teacher fined for taping children's mouths in Swedish preschool class
 
-A teacher has been convicted of harassment for taping the mouths of several five- and six-year-old pupils in an attempt to keep control of her pre-school class.
+A teacher in Sweden has been convicted of harassment for taping the mouths of several five- and six-year-old pupils in an attempt to keep control of her pre-school class.
 
 The teacher, who had denied wrongdoing, was also found to have placed post-it notes on two of the children's foreheads as punishment.
 
