@@ -1,6 +1,6 @@
 # Rumanía acusa a Rusia de atacar tres buques de carga en aguas del país de la OTAN
 
-- **Fecha de publicación:** 2026-12-19T16:20:25+00:00
+- **Fecha de publicación:** 2026-12-19T17:22:40+00:00
 - **Fuente:** BBC News (Europa)
 - **Perspectiva:** international
 - **Idioma original:** EN
@@ -32,12 +32,12 @@ Rusia acusada de utilizar IA para atraer extranjeros a la guerra de Ucrania
 
 Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.
 
-In a statement on Saturday, President NicuÈor Dan said that, based on their flight paths, there "is no doubt" that the drones responsible were launched from Crimea, the Ukrainian peninsula Russia occupied in 2014.
+In a statement on Saturday, President NicuÈor Dan said that, based on their flight paths, there "is no doubt" that the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula.
 
-Russia - which launched a full-scale invasion of its neighbour in February 2022 - has denied targeting merchant shipping in the area.
+Eighteen commercial ships have been struck in the region recently.
+
+Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports.
 
 Romanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon.
 
-Ukraine strikes Russian bridge to Crimea, Russia says
-
-Russia accused of using AI to lure foreigners into Ukraine war
+According to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze.
