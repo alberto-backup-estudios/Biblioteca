@@ -1,6 +1,6 @@
 # Nuevos ataques contra el puente de Crimea de Putin paran el tráfico ferroviario, dice Ucrania
 
-- **Fecha de publicación:** 2026-12-20T15:50:30+00:00
+- **Fecha de publicación:** 2026-12-20T22:19:15+00:00
 - **Fuente:** BBC News (Europa)
 - **Perspectiva:** international
 - **Idioma original:** EN
@@ -38,6 +38,6 @@ The Russian-installed head of the region said Ukraine had launched more than 200
 
 Also known as the Kerch bridge, it has been repeatedly attacked by Ukrainian forces - part of a wider strategy to isolate Crimea and make it militarily useless to Russia.
 
-More than 20 hits were recorded on the railway section of the crossing, the Ukrainian General Staff said referring to the latest strikes, with "several" FP-5 Flamingo missiles directly hitting where the arch column joins the bridge at "one of the most vulnerable parts of the structure".
+Later in the day, the Ministry of Defence in Moscow released images of what it said was a successful Russian attack on one of the main bridges over the Dnipro river, in the southern Ukrainian city of Zaporizhzhia. Ukraine has not commented on that reported strike.
 
-On Friday Ukrainian drones temporarily stopped rail crossings on the bridge.
+More than 20 hits were recorded on the railway section of the Kerch bridge, the Ukrainian General Staff said referring to the latest strikes, with "several" FP-5 Flamingo missiles directly hitting where the arch column joins the bridge at "one of the most vulnerable parts of the structure".
