@@ -30,14 +30,14 @@ Detalles: Lukashevych dijo que durante dos meses Ucrania había preparado la pri
 
 ### "Father" of Sea Baby naval drones reveals how Americans thwarted destruction of Russia's Black Sea Fleet in 2022
 
-Brigadier General Ivan Lukashevych, the "father" of the Sea Baby naval drones, known as Hunter, has said that in 2022 Ukraine had the opportunity to destroy a large part of the Russian Black Sea Fleet but was thwarted by the shutdown of the Starlink system.
+Brigadier General Ivan "Hunter" Lukashevych, the "father" of the Sea Baby naval drones, has described how Ukraine could have destroyed a large part of the Russian Black Sea Fleet in 2022 but was thwarted by the Starlink shutdown.
 
 Source: Lukashevych in an interview with Ukrainska Pravda
 
-Quote: "When the Americans got wind that something was happening here [in 2022], they started actively poking their noses in. CIA officers, with whom I had previously cooperated well when I served in the Counterintelligence Department, gathered information and passed it to Langley [the informal name for the headquarters of the US Central Intelligence Agency – ed.].
+Quote: "When the Americans got wind of the fact that something was happening here [in 2022], they started actively poking their noses in. CIA officers, whom I had worked well with before when I served in the Counterintelligence Department, gathered information and passed it on to Langley [the informal name for the CIA headquarters – ed.].
 
-There they learned that some Crazy Ivan was about to attack the Russian Black Sea Fleet. Immediately reacted: 'Stop! Nuclear war!'
+There they learned that some Crazy Ivan was about to attack the Russian Black Sea Fleet. They immediately reacted: 'Stop! Nuclear war!'
 
-What nuclear war? I had to drive the Russians into their holes so they don't go out to sea and don't touch our merchant fleet."
+Nuclear war? I had to drive the Russians into their holes so they didn't go out to sea and didn't touch our merchant fleet."
 
-Details: Lukashevych said that over two months Ukraine had prepared the first dozen of "primitive drones made with chewing gum and string", which could be controlled remotely via Starlink.
+Details: Lukashevych said Ukraine had spent two months preparing the first dozen "primitive drones cobbled together out of chewing gum and string", which could be controlled remotely via Starlink.
