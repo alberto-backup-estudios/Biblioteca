@@ -1,6 +1,6 @@
 # Los ucranianos esperan un respiro antes del alto el fuego de Año Nuevo
 
-- **Fecha de publicación:** 2026-12-30T18:33:47+00:00
+- **Fecha de publicación:** 2026-12-31T08:16:11+00:00
 - **Fuente:** BBC News (Europa)
 - **Perspectiva:** international
 - **Idioma original:** EN
@@ -28,7 +28,7 @@ Las autoridades rusas dijeron que 15 personas murieron y 40 resultaron heridas e
 
 A small group of people in Kyiv was seen celebrating Malanka, a New Year tradition, after Russia and Ukraine traded deadly strikes on each other.
 
-This comes as a two-day ceasefire is due to come into force to mark the new year.
+This came before a two-day ceasefire was due to come into force over the new year.
 
 A large-scale attack by Moscow overnight killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.
 
